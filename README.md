@@ -241,7 +241,7 @@ Frostbite-3/
         ├── psn/                    # PSN XI5 ticket parser
         ├── logger/
         ├── utilities/              # PreAuth / Ping / FetchClientConfig builders
-        ├── cmd/                    # side tools (bf4host, fetchcdn, ps3read, ...)
+        ├── cmd/                    # side tools (bf4host, fetchcdn, ...)
         │
         └── data/                   # runtime data + EBX data  (NOT INCLUDED)
 ```
