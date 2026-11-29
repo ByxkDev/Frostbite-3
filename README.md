@@ -215,8 +215,6 @@ A full logging system is used throughout the server (`logger/logger.go`) with `D
 Frostbite-3/
 ├── README.md
 ├── LICENSE
-├── strings.txt                     # strings extracted from the BF4 PS3 EBOOT.ELF
-│
 └── Frostbite3/
     └── Battlefield4/
         ├── main.go                 # entry point: redirector, Blaze, QoS, Nucleus, DNS, dedicated server
@@ -276,7 +274,6 @@ This starts the redirector, Blaze server, QoS listener and Nucleus. Remember tha
 
 Development relies on information from the original PS3 client:
 
-* `strings.txt` extracted from `EBOOT.ELF` (domains, URLs, component names, TDF tags, config keys)
 * Static analysis of the game's own client code (network, ghost and soldier readers)
 * RAM snapshots of the running PS3 (webMAN) while connected to our server
 * Server logs with raw hex of unknown commands and packets
