@@ -400,14 +400,44 @@ Reach out on Discord: **@Byxk**
 
 # Credits
 
+## PSN / RPCN
 * https://www.psdevwiki.com/ps3/X-I-5-Ticket
-* https://github.com/RipleyTom/rpcn/blob/master/src/server/client/ticket.rs
 * https://github.com/RipleyTom/rpcn
+* https://github.com/RipleyTom/rpcn/blob/master/src/server/client/ticket.rs
+* https://github.com/RPCS3/rpcs3
+
+## Blaze / ProtoSSL
 * https://github.com/Aim4kill/BlazeSDK
 * https://github.com/Aim4kill/Bug_OldProtoSSL
 * https://github.com/buchacho/BF4BlazeEmulator
 * https://github.com/PocketRelay/Server
-* https://github.com/RPCS3/rpcs3
+
+## Frostbite data (EBX, sb/toc)
+* https://github.com/GreyDynamics/BF4_EBX
+* https://github.com/FlashHit/Warsaw-EBX
+* https://github.com/NicknineTheEagle/Frostbite-Scripts
+
+## Libraries
+* https://github.com/golang/crypto
+* https://github.com/SSLMate/go-pkcs12
+
+## PS3 tools
+* https://github.com/aldostools/webMAN-MOD
+
+## Reverse engineering tools
+* https://hex-rays.com/ida-pro
+* https://www.wireshark.org
+* TrueAncestor Resigner / https://www.psx-place.com/members/jjkkyu.11866
+
+## Development
+* https://code.visualstudio.com
+* https://go.dev
+
+## Related projects and inspiration
+* https://github.com/manu1578/BlazeEmulatorBF4
+* https://github.com/valters-tomsons/arcadia
+* https://github.com/jacobtread/blaze-ssl-async
+* https://github.com/CadeEvs/FrostyToolsuite
 
 thank you for your work and help!
 
